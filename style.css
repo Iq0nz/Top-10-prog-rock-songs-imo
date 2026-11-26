@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #535353;
+  min-height: 100vh;
+}
+/* Iso otsikko */
+header {
+  height: 30vh;
+  width: 100%;
+  align-content: center;
+  text-align: center;
+  background-color: #535353;
+  h1 {
+    color: #ffffff;
+    font-size: clamp(1.5rem, 5rem, 8rem);
+    /* Text-shadow-kikkailu */
+    font-family: "Comic Sans MS", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    transition: text-shadow 1s ease-in-out;
+  }
+
+}
+
+/* Navigaatio */
+nav {
+  width: 90%;
+  max-width: 80ch;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: baseline;
+  align-content: stretch;
+  margin-top: 60px;
+  a {
+    color: rgb(11, 14, 14);
+    text-decoration: none;
+    background-color: #025095;
+    padding: 20px;
+    border-radius: 15px;
+    transition: box-shadow 0.5s ease-in;
+    transition: transform 0.5s ease-in;
+  }
+  a:hover {
+    color: #222222;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 10px #ffc857;
+    transform: scale(1.1);
+  }
+}
+/* Pääsisältö */
+main {
+  width: 90%;
+  max-width: 80ch;
+  font-size: clamp(0.75rem, 1rem, 2rem);
+  background-color: #ffffff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  a {
+    color: #222222;
+    text-decoration: underline double #222222 1px;
+  }
+  a:hover {
+    color: #db6c2c;
+    text-decoration: underline wavy #db6c2c 1px;
+  }
+  b,
+  strong {
+    color: #db3a34;
+  }
+  h2 {
+    font-family:
+      "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    font-size: 2em;
+    line-height: 35px;
+    border-bottom: 3px solid #ffc857;
+  }
+}
+/* Alapalkki tms. */
+footer {
+  margin: 10px 10px 20px 10px;
+  font-style: italic;
+  color: #b6b6b6;
+}
